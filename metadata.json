@@ -1,0 +1,6 @@
+{
+  "name": "매매 복기 & 레버리지 분석기",
+  "description": "거래소 매매 내역 차트 복기, 블라인드·랜덤 차트게임, 레버리지·시드 시뮬레이션, 100판 챌린지 최고기록을 통합 제공하는 트레이딩 분석 워크스테이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
